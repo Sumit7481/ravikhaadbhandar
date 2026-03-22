@@ -1,0 +1,12 @@
+<button id="buyBtn" style="padding: 10px 20px; cursor: pointer;">Buy Product</button>
+
+<div id="orderModal" style="display:none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); border: 1px solid #ccc; padding: 20px; background: white; z-index: 1000;">
+    <h3>Order Details</h3>
+    <input type="text" id="userName" placeholder="Your Name" required><br><br>
+    <input type="text" id="userAddress" placeholder="Full Address" required><br><br>
+    <input type="tel" id="userPhone" placeholder="Your Phone Number" required><br><br>
+    <button onclick="sendOrder()">Submit Order</button>
+    <button onclick="closeForm()">Cancel</button>
+</div>
+
+<div id="overlay" style="display:none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 999;"></div>
